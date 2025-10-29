@@ -1,0 +1,1652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookNest - Online Library Shelf</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .checked {
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-[#fcf1cf]  flex flex-col md:flex-row min-h-screen">
+
+        <!-- Sidebar Navigation -->
+
+        <header
+            class="bg-[#2f2404] shadow-md w-full  md:w-56 p-2  flex   md:flex-col justify-around md:justify-start gap-4">
+            <h1 class="md:block text-white font-serif md:text-2xl font-bold  mb-2 pl-5 underline">BookNest</h1>
+            <nav class="pl-5">
+                <ul class="flex flex-wrap md:flex-col gap-4 sm-gap-1 ">
+                    <li><a href="#fiction-books" class=" font-semibold text-white hover:underline">Fiction</a></li>
+                    <li><a href="#non-fiction-books" class="font-semibold text-white hover:underline">Non-Fiction</a>
+                    </li>
+                    <li><a href="#self-help-books" class="font-semibold text-white hover:underline">Self-Help</a></li>
+                    <li><a href="#tech-books" class=" font-semibold text-white hover:underline">Tech</a></li>
+                    <li><a href="#history-books" class=" font-semibold text-white hover:underline">History</a></li>
+
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main Content Area -->
+
+        <main class="flex-1 p-2 space-y-5">
+            <section class="bg-[#fff] rounded-xl p-5 shadow-md m-5 flex-grow ">
+                <h1 class="font-serif text-2xl font-bold mb-4">Welcome to BookNest</h1>
+                <p class="font-mono">Your online library shelf. Explore a wide range of books across various genres.</p>
+                <div class="flex flex-wrap justify-center overflow-x-auto gap-6 mt-4">
+
+
+
+                    <article
+                        class="bg-[#e6d5c3] rounded-lg shadow-md p-4 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/e4/It_Ends_with_Us_%28Colleen_Hoover%29.png"
+                            alt="Book2" class="w-full h-28 object-cover rounded-md mb-2">
+                        <h3 class="font-semibold text-sm">It Ends with Us</h3>
+                        <p class="text-xs text-black">by Colleen Hoover</p>
+                        <a href="https://en.wikipedia.org/wiki/The_Alchemist_(novel)" class="mt-auto text-center">
+                            <button class="mt-2 bg-gray-700 text-white px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#e7cfb4] rounded-lg shadow-md p-4 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/2/28/Atomic_Habits_book_cover.jpg"
+                            alt="Book" class="w-full h-28 object-cover rounded-md mb-2">
+                        <h3 class="font-semibold text-sm">Atomic Habits</h3>
+                        <p class="text-xs text-black">by James Clear</p>
+                        <a href="https://en.wikipedia.org/wiki/Atomic_Habits" class="mt-auto text-center">
+                            <button class="mt-2 bg-gray-700 text-white px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-4 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/d/db/Fahrenheit_451_1st_ed_cover.jpg"
+                            alt="Book" class="w-full h-28 object-cover rounded-md mb-2">
+                        <h3 class="font-semibold text-sm">Fahrenheit 451</h3>
+                        <p class="text-xs text-black">by Ray Bradbury</p>
+                        <a href="https://en.wikipedia.org/wiki/Fahrenheit_451" class="mt-auto text-center">
+                            <button class="mt-2 bg-gray-700 text-white px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffe4cc] rounded-lg shadow-md p-4 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/d/df/The_Silent_Patient_early_2019_UK_edition.png"
+                            alt="Book" class="w-full h-28 object-cover rounded-md mb-2">
+                        <h3 class="font-semibold text-sm">The Silent Patient</h3>
+                        <p class="text-xs text-black">by Alex Michaelides</p>
+                        <a href="https://en.wikipedia.org/wiki/The_Silent_Patient" class="mt-auto text-center">
+                            <button class="mt-2 bg-gray-700 text-white px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- fiction books-->
+            <section id="fiction-books" class="space-y-3 pl-5 pt-5">
+                <h1 class=" font-serif text-2xl font-bold mb-4 border-b-2 border-black/20 pb-1">Fiction
+                </h1>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto h-80 mb-4">
+
+                    <article
+                        class="bg-[#f7f7c9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/1/1e/Thegodofsmallthings.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The God of Small Things</h3>
+                        <p class="text-xs text-black font-mono">by Arundhati Roy</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_God_of_Small_Things" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/5d/NorwegianWood.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Norwegian Wood</h3>
+                        <p class="text-xs text-black font-mono">by Haruki Murakami</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Norwegian_Wood_(novel)" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#ebc299] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Nineteen Eighty-Four</h3>
+                        <p class="text-xs text-black font-mono">by George Orwell</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Nineteen_Eighty-Four" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#fff5ff] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/6/66/Never_Let_Me_Go_%28First-edition_cover%29.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Never Let Me Go</h3>
+                        <p class="text-xs text-black font-mono">by Kazuo Ishiguro</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Never_Let_Me_Go_(novel)" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#ffd1ab] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/4/4a/The_White_Tiger.JPG" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The White Tiger</h3>
+                        <p class="text-xs text-black font-mono">by Aravind Adiga</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_White_Tiger_(Adiga_novel)"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffdbc9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/4/45/Life_of_Pi_cover.png " alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Life of Pi</h3>
+                        <p class="text-xs text-black font-mono">by Yann Martel</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Life_of_Pi" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffebe6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/87/The_Midnight_Library.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Midnight Library</h3>
+                        <p class="text-xs text-black font-mono">by Matt Haig</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Midnight_Library" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#f0f5f5] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/8f/The_Book_Thief_by_Markus_Zusak_book_cover.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Book Thief</h3>
+                        <p class="text-xs text-black font-mono">by Markus Zusak</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Book_Thief" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#fff5e6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/PrideAndPrejudiceTitlePage.jpg/500px-PrideAndPrejudiceTitlePage.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Pride and Prejudice</h3>
+                        <p class="text-xs text-black font-mono">by Jane Austen</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Pride_and_Prejudice" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ebfaeb] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg/500px-To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">To Kill a Mockingbird</h3>
+                        <p class="text-xs text-black font-mono">by Markusk</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#e7cfb4] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Huckleberry_Finn_book.JPG/500px-Huckleberry_Finn_book.JPG"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center">Adventures of Huckleberry</h3>
+                        <p class="text-xs text-black font-mono">by Mark Twain</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/6/6b/Harry_Potter_and_the_Philosopher%27s_Stone_Book_Cover.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Harry Potter</h3>
+                        <p class="text-xs text-black font-mono">by J. K. Rowling</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+
+            <!--non-friction-books-->
+
+            <section class="space-y-3 pl-5 pt-5">
+                <h1 id="non-fiction-books" class=" font-serif text-2xl font-bold mb-4 border-b-2 border-black/20 pb-1">
+                    Non-Fiction
+                </h1>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto h-80 mb-4 ">
+
+                    <article
+                        class="bg-[#f7f7c9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/ac/SilentSpring.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Silent Spring</h3>
+                        <p class="text-xs text-black font-mono">by Rachel Carson</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Silent_Spring" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform ">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/The_Education_of_Henry_Adams_%281918%29_title_page.jpg/500px-The_Education_of_Henry_Adams_%281918%29_title_page.jpg"
+                            alt="Book" class="w-full  h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono text-center">The Education of Henry Adams</h3>
+                        <p class="text-xs text-black font-mono">by Henry Adams</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked "></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Education_of_Henry_Adams"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+
+
+
+
+
+
+                    <article
+                        class="bg-[#ebc299] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/8c/TheDoubleHelix.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Double Helix</h3>
+                        <p class="text-xs text-black font-mono">by James Watson</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Double_Helix?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#fff5ff] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/e0/SpeakMemory.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Speak, Memory</h3>
+                        <p class="text-xs text-black font-mono">by Vladimir Nabokov</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Speak,_Memory" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#ffd1ab] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/The_4-Hour_Workweek_%28front_cover%29.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The 4-Hour Workweek</h3>
+                        <p class="text-xs text-black font-mono">by Timothy Ferriss</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_4-Hour_Workweek?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffdbc9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sapiens-_A_Brief_History_of_Humankind.png/330px-Sapiens-_A_Brief_History_of_Humankind.png "
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Sapiens</h3>
+                        <p class="text-xs text-black font-mono">by Yuval Noah Harari</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffebe6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/1/1f/Educated_%28Tara_Westover%29.png"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Educated</h3>
+                        <p class="text-xs text-black font-mono">by Tara Westover</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Educated_(memoir)" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#f0f5f5] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/ec/Outliers_%28book_cover%29.png"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Outliers</h3>
+                        <p class="text-xs text-black font-mono">by Malcolm Gladwell</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Outliers_(book)" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#fff5e6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/2/28/Atomic_Habits_book_cover.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Atomic Habits</h3>
+                        <p class="text-xs text-black font-mono">by James Clear</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Atomic_Habits" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ebfaeb] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/c/c1/Thinking%2C_Fast_and_Slow.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Thinking, Fast and Slow</h3>
+                        <p class="text-xs text-black font-mono">by Daniel Kahneman</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#e7cfb4] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/7f/The_Power_of_Habit.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center">
+                            The Power of Habit</h3>
+                        <p class="text-xs text-black font-mono">by Charles Duhigg</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Power_of_Habit" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/73/Thetippingpoint.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Tipping Point</h3>
+                        <p class="text-xs text-black font-mono">by Malcolm Gladwell</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Tipping_Point" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+
+
+            <!--Self-help-section-->
+
+            <section id="self-help-books" class="space-y-3 pl-5 pt-5">
+                <h1 class=" font-serif text-2xl font-bold mb-4 border-b-2 border-black/20 pb-1">
+                    Self-Help
+                </h1>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto h-80 mb-4 ">
+
+                    <article
+                        class="bg-[#f7f7c9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/e9/Think_and_grow_rich_original_cover.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Think and Grow Rich</h3>
+                        <p class="text-xs text-black font-mono">by Napoleon Hill </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Think_and_Grow_Rich?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform ">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/0/02/TheSecretLogo.jpg" alt="Book"
+                            class="w-full  h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center">The Secret</h3>
+                        <p class="text-xs text-black font-mono">by Rhonda Byrne</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked "></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Secret_(Byrne_book)?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+                    <article
+                        class="bg-[#ebc299] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/52/The_Four_Agreements.jpeg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono">The Four Agreements</h3>
+                        <p class="text-xs text-black font-mono">by Don Miguel Ruiz</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Four_Agreements?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#fff5ff] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/12_Rules_for_Life_Front_Cover_%282018_first_edition%29.jpg/500px-12_Rules_for_Life_Front_Cover_%282018_first_edition%29.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            12 Rules for Life</h3>
+                        <p class="text-xs text-black font-mono">by Jordan Peterson</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/12_Rules_for_Life?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#ffd1ab] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/0/0f/You_Can_Heal_Your_Life.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">You Can Heal Your Life</h3>
+                        <p class="text-xs text-black font-mono">by Louise Hay</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/You_Can_Heal_Your_Life?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffdbc9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/6/66/TPON_Cover_LG.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Power of Now</h3>
+                        <p class="text-xs text-black font-mono">by Eckhart Tolle</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Power_of_Now" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffebe6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/86/The_Power_of_Positive_Thinking_%28Norman_Vincent_Peale%29.png"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono text-center">Power of Positive Thinking</h3>
+                        <p class="text-xs text-black font-mono">by Norman Vincent Peale</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Power_of_Positive_Thinking"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#f0f5f5] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/9/93/TheMagicOfThinkingBig.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Magic of Thinking Big</h3>
+                        <p class="text-xs text-black font-mono">by David J.Schwartz</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="hhttps://en.wikipedia.org/wiki/The_Magic_of_Thinking_Big" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#fff5e6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/1/1e/QuietBookCover.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Quiet</h3>
+                        <p class="text-xs text-black font-mono">by Susan Cain</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Quiet:_The_Power_of_Introverts_in_a_World_That_Can%27t_Stop_Talking"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ebfaeb] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/5c/Emotional_Intelligence_Book_Cover.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Emotional Intelligence</h3>
+                        <p class="text-xs text-black font-mono">by Daniel Goleman</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Emotional_Intelligence" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#e7cfb4] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/3/39/SelfHelp.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center">
+                            Self Help</h3>
+                        <p class="text-xs text-black font-mono">by Edward Docx</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Power_of_Habit" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/73/Thetippingpoint.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Tipping Point</h3>
+                        <p class="text-xs text-black font-mono">by Malcolm Gladwell</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/The_Tipping_Point" class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+
+            <!--Tech-books-section-->
+
+            <section id="tech-books" class="space-y-3 pl-5 pt-5 text-center">
+                <h1 class=" font-serif text-2xl font-bold mb-4 border-b-2 border-black/20 pb-1 text-left">
+                    Technology
+                </h1>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto h-85 mb-4 ">
+
+                    <article
+                        class="bg-[#f7f7c9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/61fE9l0gPIL._AC_UF1000,1000_QL80_.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center pb-1">
+                            Python Programming</h3>
+                        <p class="text-xs text-black font-mono">by John Zelle</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/python-programming.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform ">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/The_C_Programming_Language%2C_First_Edition_Cover.svg/500px-The_C_Programming_Language%2C_First_Edition_Cover.svg.png"
+                            alt="Book" class="w-full  h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center pb-1">The C Programming Language
+                        </h3>
+                        <p class="text-xs text-black font-mono">by Brian Kernighan & Dennis Ritchie</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked "></i>
+
+                        </div>
+                        <a href="https://ia903407.us.archive.org/35/items/the-ansi-c-programming-language-by-brian-w.-kernighan-dennis-m.-ritchie.org/The%20ANSI%20C%20Programming%20Language%20by%20Brian%20W.%20Kernighan%2C%20Dennis%20M.%20Ritchie.pdf"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+                    <article
+                        class="bg-[#ebc299] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.gy0mjNRRs3VV2Y9iXOLe1gAAAA?cb=12&ucfimg=1&w=200&h=306&c=7&p=0"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono pb-1">The Singularity Is Near</h3>
+                        <p class="text-xs text-black font-mono">by Ray Kurzweil</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://www.google.co.in/books/edition/The_Singularity_is_Nearer/CDPlEAAAQBAJ?hl=en&gbpv=1&pg=PT10&printsec=frontcover"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#fff5ff] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/0/0b/Weapons_of_Math_Destruction.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">
+                            Weapons of Math Destruction</h3>
+                        <p class="text-xs text-black font-mono">by Cathy O'Neil</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Weapons_of_Math_Destruction?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#ffd1ab] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://www.ft.com/__origami/service/image/v2/images/raw/http%3A//ig.ft.com/static/sites/business-book-of-the-year/covers/The_Second_Machine_Age.jpg?quality=high&source=ft_ig_business_book_award&width=400"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">The Second Machine Age</h3>
+                        <p class="text-xs text-black font-mono">by Erik Brynjolfsson & Andrew McAfee</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://archive.org/details/secondmachineage0000bryn?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffdbc9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://i5.walmartimages.com/asr/51bf8a02-80fc-4a10-b298-6a0b8e568739_1.c7bae7c2a3a20d6278ee163c0d7f7b57.jpeg?odnBg=ffffff&odnHeight=1000&odnWidth=1000"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">The Soul of a New Machine</h3>
+                        <p class="text-xs text-black font-mono">by Tracy Kidder</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-soul-of-a-new-machine.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffebe6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/ea/Quantum_Supremacy_by_Kaku.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono text-center">Quantum Supremacy</h3>
+                        <p class="text-xs text-black font-mono">by Michio Kaku</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Quantum_Supremacy?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#f0f5f5] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQceIQLmajETGmRcq5_L3c8tOy_OpaMhGgx5NhxFxbuhUDvFaaW"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">The Pragmatic Programmer</h3>
+                        <p class="text-xs text-black font-mono">by Andy Hunt</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-pragmatic-programmer.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#fff5e6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQmi5C_buRLZ7oCXrfwbgjx4RVesQ3SPSDafjhF2L3HLxBVlYt"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">
+                            Deep Learning</h3>
+                        <p class="text-xs text-black font-mono">by John D.Kelleher</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/deep-learning.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ebfaeb] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://cdn.bookey.app/files/book/1709865338000.png" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Superintelligence</h3>
+                        <p class="text-xs text-black font-mono">by Nick Bostrom</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/superintelligence.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#e7cfb4] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/1/10/Innovators_book_cover.jpg"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center">
+                            The Innovators</h3>
+                        <p class="text-xs text-black font-mono">by Walter Isaacson</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-innovators.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/91DGHmkQmjL._SL1500_.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Fluent Python </h3>
+                        <p class="text-xs text-black font-mono">by Luciano Ramalho</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/fluent-python.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+
+
+
+
+            <!--history-books-->
+            <section id="history-books" class="space-y-3 pl-5 pt-5 text-center">
+                <h1 class=" font-serif text-2xl font-bold mb-4 border-b-2 border-black/20 pb-1 text-left">
+                    History
+                </h1>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto h-80 mb-4 ">
+
+                    <article
+                        class="bg-[#f7f7c9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://cdn.bookey.app/files/publish-book/The%20Discovery%20Of%20India.-9438968.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center pb-1">
+                            The Discovery Of India</h3>
+                        <p class="text-xs text-black font-mono">by John Nehru Jawaharlal
+                        </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-discovery-of-india.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform ">
+                        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJFpvZn43S5LmGAjUjVFpe_1_2RhfTLx4M02Wn8iDDgHLveARv"
+                            alt="Book" class="w-full  h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center pb-1">India After Gandhi </h3>
+                        <p class="text-xs text-black font-mono">by Ramachandra Guha
+                        </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked "></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/india-after-gandhi.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+
+                    <article
+                        class="bg-[#ebc299] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yMjgwNDAyMi9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTc3MzEzNDg2MX0.yARELSpJc1iLZE4W4xD3C8cIasOQxPD0AEg3du1gAzE/img.jpg?width=980"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono pb-1">The Wright Brothers</h3>
+                        <p class="text-xs text-black font-mono">by David McCullough</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-wright-brothers.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#fff5ff] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc1P-j6sehvM6iB6iaPdIj6BalrnT2657lezovZiW6IzIyT6fE"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">
+                            The Second World War</h3>
+                        <p class="text-xs text-black font-mono">by Antony Beevor</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-second-world-war.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#ffd1ab] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/61qEc-9DaIL._UF1000,1000_QL80_.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">Freedom</h3>
+                        <p class="text-xs text-black font-mono">by Sebastian Junger</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/freedom.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffdbc9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://images.csmonitor.com/csmarchives/2011/03/91034403.JPG?alias=standard_900x600"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Collapse</h3>
+                        <p class="text-xs text-black font-mono">by Jared Diamondr</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/collapse.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ffebe6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/61PeWHORzrL._UF1000,1000_QL80_.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono text-center">Lost Worlds </h3>
+                        <p class="text-xs text-black font-mono">by Michael Bywater
+                        </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/lost-worlds.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#f0f5f5] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/81ZOLORKgpL.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">Team of Rivals</h3>
+                        <p class="text-xs text-black font-mono">by Doris Kearns Goodwin</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/team-of-rivals.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#fff5e6] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGXJClT70W2mH0uguBfdCFOZtof3H9qbDaW2CHog1Wra0jr8HI"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">
+                            Dominion</h3>
+                        <p class="text-xs text-black font-mono">by Stephen R. Bown</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/dominion.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ebfaeb] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1171501730i/103749.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">
+                            Persian Fire</h3>
+                        <p class="text-xs text-black font-mono">by Tom Holland
+                        </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/persian-fire.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#e7cfb4] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/71swQJADfqL._AC_UF1000,1000_QL80_.jpg"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center">
+                            Civilization</h3>
+                        <p class="text-xs text-black font-mono">by Niall Ferguson</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/civilization.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1434493048i/22098550.jpg"
+                            alt="Book" class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono">Pax</h3>
+                        <p class="text-xs text-black font-mono">by Sara Pennypacker</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/pax.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+
+            <!--recommended-books-->
+            <section id="history-books" class="space-y-3 pl-5 pt-5 text-center">
+                <h1 class=" font-serif text-2xl font-bold mb-4 border-b-2 border-black/20 pb-1 text-left">
+                    Recommended Books
+                </h1>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto h-80 mb-4 ">
+
+                    <article
+                        class="bg-[#f7f7c9] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://cdn.bookey.app/20201108155039934/20201108155107142.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center pb-1">
+                            Atomic Habits</h3>
+                        <p class="text-xs text-black font-mono">by James Clear
+                        </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/atomic-habits.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-gray-300 rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform ">
+                        <img src="https://m.media-amazon.com/images/I/51Z0nLAfLmL._SX322_BO1,204,203,200_.jpg"
+                            alt="Book" class="w-full  h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono text-center pb-1">The Singularity Is Nearer
+                        </h3>
+                        <p class="text-xs text-black font-mono">by Ray Kurzweil
+                        </p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked "></i>
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/the-singularity-is-nearer.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#ebc299] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://cdn.bookey.app/20200906150107237/20200927160858327.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-xs font-mono pb-1">Deep Work</h3>
+                        <p class="text-xs text-black font-mono">by Cal Newport</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/deep-work.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                    <article
+                        class="bg-[#fff5ff] rounded-lg shadow-md p-3 min-w-[130px] flex flex-col items-center hover:scale-105 transition-transform">
+                        <img src="https://m.media-amazon.com/images/I/71g2ednj0JL._AC_UF1000,1000_QL80_.jpg" alt="Book"
+                            class="w-full h-[10rem] object-cover rounded-md mb-2">
+
+                        <h3 class="pt-1 font-semibold text-sm font-mono pb-1">
+                            Thinking, Fast and Slow</h3>
+                        <p class="text-xs text-black font-mono">by Daniel Kahneman</p>
+                        <div class="pt-1">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star-half-o checked"></i>
+                        </div>
+                        <a href="https://cdn.bookey.app/files/pdf/book/en/thinking-fast-and-slow.pdf?utm_source=chatgpt.com"
+                            class="mt-auto text-center">
+                            <button
+                                class="mt-2 bg-gray-700 text-white font-mono px-3 py-1 rounded hover:bg-blue-600">Read
+                                More</button>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+
+
+
+        </main>
+
+    </div>
+
+    <footer class="bg-gray-700 mt-1 text-white">
+        <p class="text-center p-4 text-sm">
+            &copy; 2025 BookNest
+
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
